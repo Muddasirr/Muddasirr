@@ -1,6 +1,6 @@
 ## Muddasir Rizwan
 
-Software engineer in Karachi. I build full-stack web products and AI agents, from the React front end to the Python services behind it. Looking for full-stack and AI engineering roles, onsite in Pakistan or remote.
+Software engineer in Karachi. I build full-stack web products and AI agents, from the React front end to the Python services behind it. 
 
 **Currently:** software engineer at Codet.ai. I work on a no-code app platform (Next.js workflow canvas, drag-and-drop UI builder, in-app AI assistant) and on a LangGraph agent that tests infrastructure changes on a Kubernetes canary before recommending them for production.
 
